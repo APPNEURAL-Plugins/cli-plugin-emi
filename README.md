@@ -1,4 +1,4 @@
-# @appneural/plugin-emi
+# @appneural/cli-plugin-emi
 
 plugin-emi plugin for APPNEURAL CLI
 
